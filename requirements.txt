@@ -1,0 +1,26 @@
+# MongoDB MCP Backend - Clean Requirements
+# Use this for fresh installation to avoid conflicts
+
+# Async support (required for MCP compatibility)
+anyio>=4.5.0
+
+# Data validation (MCP compatible version)
+pydantic>=2.7.2,<3.0.0
+
+# File upload support (MCP compatible version)
+python-multipart>=0.0.9
+
+# Web framework core
+starlette>=0.27.0,<0.50.0
+
+# FastAPI framework
+fastapi>=0.104.1,<0.120.0
+
+# ASGI server
+uvicorn[standard]>=0.24.0,<0.35.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# HTTP client for requests
+httpx>=0.25.0
